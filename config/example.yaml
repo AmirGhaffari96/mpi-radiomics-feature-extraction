@@ -16,4 +16,3 @@ setting:
   force2D: false
   correctMask: true
   geometryTolerance: 0.001
-

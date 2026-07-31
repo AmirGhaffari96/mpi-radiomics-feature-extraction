@@ -10,4 +10,3 @@ Contributions are welcome through GitHub issues and pull requests.
 
 For scientific changes, describe the image preprocessing, segmentation assumptions,
 discretization, PyRadiomics version, and validation dataset in the pull request.
-
