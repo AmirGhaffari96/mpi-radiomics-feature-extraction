@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mpi-radiomics"
+version = "1.0.0"
+description = "Reproducible PyRadiomics feature extraction from reconstructed MPI scans and ROI masks"
+readme = "README.md"
+requires-python = ">=3.9,<3.13"
+license = {text = "MIT"}
+keywords = ["radiomics", "MPI", "medical-imaging", "PyRadiomics", "NRRD"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+  "pandas>=2.0,<3",
+  "openpyxl>=3.1,<4",
+  # The official PyPI 3.1.0 archive declares an inconsistent internal version.
+  # Pin the corresponding immutable upstream release commit instead.
+  "pyradiomics @ https://github.com/AIM-Harvard/pyradiomics/archive/6a761c4eb01905cfcb1139b0b158547c55edd4df.tar.gz",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9", "ruff>=0.9,<1"]
+
+[project.scripts]
+mpi-radiomics = "mpi_radiomics.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"

@@ -1,0 +1,19 @@
+imageType:
+  Original: {}
+
+featureClass:
+  firstorder: []
+  shape: []
+  glcm: []
+  glrlm: []
+  glszm: []
+  gldm: []
+  ngtdm: []
+
+setting:
+  binCount: 64
+  label: 1
+  force2D: false
+  correctMask: true
+  geometryTolerance: 0.001
+
