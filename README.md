@@ -382,22 +382,3 @@ pytest -q
 
 Contributions are described in [CONTRIBUTING.md](CONTRIBUTING.md). Please never open an issue or
 commit containing protected health information.
-
-## Citation and standards
-
-If you use the extracted features in research, cite PyRadiomics and report its version and full
-parameterization. The formula note links the PyRadiomics documentation and the Image Biomarker
-Standardisation Initiative (IBSI). A suitable software citation is:
-
-> van Griethuysen JJM, et al. Computational Radiomics System to Decode the Radiographic Phenotype.
-> *Cancer Research*. 2017;77(21):e104-e107. doi:10.1158/0008-5472.CAN-17-0339.
-
-For standardized terminology and reporting, also cite:
-
-> Zwanenburg A, et al. The Image Biomarker Standardization Initiative: Standardized Quantitative
-> Radiomics for High-Throughput Image-based Phenotyping. *Radiology*. 2020;295(2):328-338.
-> doi:10.1148/radiol.2020191145.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
